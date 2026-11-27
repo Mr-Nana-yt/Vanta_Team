@@ -1,0 +1,6 @@
+.venv/
+Vanta_Team/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
